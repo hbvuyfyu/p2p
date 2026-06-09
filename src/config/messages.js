@@ -1,0 +1,136 @@
+module.exports = {
+  welcome: 'مرحبًا بك في {appName}!\n\nيرجى مشاركة جهة الاتصال للتحقق من هويتك.',
+  shareContact: '📱 مشاركة جهة الاتصال',
+  channelSub: 'يرجى الاشتراك في قناتنا الإلزامية لمتابعة استخدام البوت.',
+  goToChannel: '📢 الذهاب إلى القناة',
+  checkSubscription: '✅ تحقق من الاشتراك',
+  notSubscribed: 'عذرًا، لم يتم التحقق من اشتراكك. يرجى الاشتراك أولاً ثم اضغط "تحقق من الاشتراك".',
+  mainMenu: 'القائمة الرئيسية',
+  buyBtn: '🟢 أريد الشراء',
+  sellBtn: '🔴 أريد البيع',
+  bookOfferBtn: '📌 حجز عرض',
+  myOffersBtn: '📋 عروضي',
+  referralBtn: '🤝 نظام الإحالة',
+  accountBtn: '👤 حسابي',
+  supportBtn: '🎧 الدعم الفني',
+  alertsBtn: '🔔 إدارة التنبيهات',
+  backBtn: '↩️ رجوع',
+  homeBtn: '🏠 الرئيسية',
+  cancelBtn: '❌ إلغاء',
+  confirmBtn: '✅ تأكيد',
+  doneBtn: '✅ انتهى',
+  nextBtn: 'التالي ⏭',
+  prevBtn: '⏮ السابق',
+  bookNowBtn: '🛒 احجز الآن',
+
+  buyFlow: {
+    header: 'العملة: USDT\nالنوع: شراء\n\nيرجى إدخال السعر الذي تريد الشراء به:',
+    enterMin: 'يرجى إدخال الحد الأدنى (USDT):',
+    enterMax: 'يرجى إدخال الحد الأقصى (USDT):',
+    selectPayment: 'يرجى اختيار طرق الدفع:',
+    summary: '📋 ملخص عرض الشراء\n\n💰 العملة: USDT\n📊 النوع: شراء\n💲 السعر: {price}\n📉 الحد الأدنى: {minAmount}\n📈 الحد الأقصى: {maxAmount}\n💳 طرق الدفع: {paymentMethods}',
+    confirmed: '✅ تم إنشاء عرض الشراء بنجاح!\n\n🔢 رقم العرض: {offerId}\n\nتم نشر العرض في القناة.',
+    canceled: '❌ تم إلغاء العرض.',
+  },
+
+  sellFlow: {
+    header: 'العملة: USDT\nالنوع: بيع\n\nيرجى إدخال السعر الذي تريد البيع به:',
+    enterMin: 'يرجى إدخال الحد الأدنى (USDT):',
+    enterMax: 'يرجى إدخال الحد الأقصى (USDT):',
+    selectPayment: 'يرجى اختيار طرق الدفع التي تقبلها:',
+    summary: '📋 ملخص عرض البيع\n\n💰 العملة: USDT\n📊 النوع: بيع\n💲 السعر: {price}\n📉 الحد الأدنى: {minAmount}\n📈 الحد الأقصى: {maxAmount}\n💳 طرق الدفع: {paymentMethods}',
+    confirmed: '✅ تم إنشاء عرض البيع بنجاح!\n\n🔢 رقم العرض: {offerId}\n\nتم نشر العرض في القناة.',
+    canceled: '❌ تم إلغاء العرض.',
+  },
+
+  booking: {
+    enterAmount: 'يرجى إدخال الكمية المراد {type}ها (USDT):',
+    amountOutOfRange: '⚠️ الكمية يجب أن تكون بين {min} و {max} USDT.',
+    selectPayment: 'يرجى اختيار طريقة الدفع:',
+    summary: '📋 ملخص الطلب\n\n🔢 رقم العرض: {offerId}\n💰 العملة: USDT\n📊 النوع: {type}\n💵 الكمية: {amount}\n💲 السعر: {price}\n💵 الإجمالي: {total}\n💳 طريقة الدفع: {paymentMethod}\n\nعمولة الوسيط: {fee}%',
+    confirmed: '✅ تم تأكيد الطلب!\n\nتم إخطار صاحب العرض.',
+    sellerNotify: '📥 لديك طلب جديد على عرضك #{offerId}\n\n💵 الكمية: {amount} USDT\n💳 طريقة الدفع: {paymentMethod}',
+    pendingApproval: '⏳ تم إرسال طلبك إلى صاحب العرض. يرجى الانتظار...',
+  },
+
+  escrow: {
+    depositInfo: '🔐 تعليمات الدفع\n\nيرجى تحويل {amount} USDT إلى العنوان التالي:\n\n📎 {walletAddress}\n\n⚠️ تأكد من التحويل عبر شبكة BEP20',
+    confirmDeposit: '✅ تأكيد التحويل',
+    depositConfirmed: '✅ تم تأكيد تحويلك. جاري التحقق...',
+    enterWallet: 'يرجى إدخال عنوان محفظة BEP20 الخاص بك:',
+    buyerPaymentInfo: '💳 يرجى تحويل المبلغ إلى البائع عبر طريقة الدفع المتفق عليها.\n\nبعد التحويل، أرسل إثبات الدفع (صورة أو ملف).',
+    uploadProof: '📸 إرسال إثبات الدفع',
+    proofReceived: '📸 تم استلام إثبات الدفع. جاري الإخطار بالبائع...',
+    sellerConfirmReceipt: '📥 البائع يؤكد استلام الدفع؟',
+    confirmReceipt: '✅ تأكيد الاستلام',
+    rejectReceipt: '❌ رفض',
+    receiptConfirmed: '✅ تم تأكيد استلام الدفع!',
+    receiptRejected: '❌ تم رفض إثبات الدفع. سيتم مراجعة الأمر.',
+    enterBuyerWallet: 'يرجى إدخال عنوان محفظة BEP20 لاستلام USDT:',
+    transferInitiated: '📤 جاري تحويل USDT إلى محفظتك...',
+    transferComplete: '✅ تم تحويل {amount} USDT بنجاح إلى محفظتك!\n\nرقم العملية: {txHash}',
+  },
+
+  review: {
+    rateSeller: '⭐ يرجى تقييم البائع (1-5):',
+    rateBuyer: '⭐ يرجى تقييم المشتري (1-5):',
+    thanks: 'شكرًا لتقييمك!',
+  },
+
+  myOffers: {
+    noOffers: 'لا تملك أي عروض حاليًا.',
+    offerLine: '🔢 #{id} | {type} | {amount} USDT | 💲 {price} | {status}',
+    editBtn: '✏️ تعديل',
+    cancelOfferBtn: '🗑 إلغاء',
+    repostBtn: '🔄 إعادة نشر',
+  },
+
+  referral: {
+    info: '🤝 نظام الإحالة\n\nرابط الإحالة الخاص بك:\n📎 {refLink}\n\n👥 عدد الإحالات: {count}\n💰 أرباح الإحالة: {earnings} USDT\n📊 صفقات الإحالة: {trades}',
+  },
+
+  account: {
+    info: '👤 حسابي\n\n📛 الاسم: {name}\n📱 الهاتف: {phone}\n🆔 Telegram ID: {id}\n📅 التسجيل: {date}\n🔄 العمليات: {trades}\n⭐ التقييم: {rating}\n💰 الرصيد: {balance} USDT\n👥 الإحالات: {referrals}\n📌 الحالة: {status}',
+  },
+
+  support: {
+    menu: '🎧 الدعم الفني\n\nكيف يمكننا مساعدتك؟',
+    newTicket: '📩 فتح تذكرة جديدة',
+    myTickets: '📋 التذاكر السابقة',
+    enterMessage: 'يرجى كتابة رسالتك:',
+    ticketCreated: '✅ تم فتح التذكرة #{ticketId}\n\nسنتواصل معك قريبًا.',
+  },
+
+  alerts: {
+    menu: '🔔 إدارة التنبيهات\n\nتحكم في إشعاراتك:',
+    trades: '📊 إشعارات الصفقات',
+    messages: '💬 إشعارات الرسائل',
+    offers: '📋 إشعارات العروض',
+    referrals: '🤝 إشعارات الإحالة',
+    enabled: 'مفعّل ✅',
+    disabled: 'معطّل ❌',
+  },
+
+  channelOffer: '━━━━━━━━━━━━━━━\n🔢 رقم العرض: #{offerId}\n━━━━━━━━━━━━━━━\n\n📊 النوع: {type} USDT\n💵 الكمية: {min} → {max} USDT\n💲 السعر: {price}\n💳 طرق الدفع: {paymentMethods}\n\n👤 التاجر: @{merchant}\n⭐ التقييم: {rating}/5\n🔄 الصفقات: {trades}\n\n💰 عمولة الوسيط: {fee}%\n━━━━━━━━━━━━━━━',
+
+  admin: {
+    panel: '🛠 لوحة التحكم',
+    stats: '📊 الإحصائيات',
+    users: '👥 المستخدمين',
+    offers: '📋 العروض',
+    orders: '📦 الطلبات',
+    settings: '⚙️ الإعدادات',
+    broadcast: '📢 إرسال رسالة',
+    toggleBot: '🔌 تفعيل/إيقاف البوت',
+    searchUser: '🔍 بحث عن مستخدم',
+    addUser: '➕ إضافة أدمن',
+    removeAdmin: '➖ حذف أدمن',
+    botDisabled: '⚠️ البوت معطّل حاليًا.',
+    statsInfo: '📊 إحصائيات النظام\n\n👥 المستخدمين: {users}\n🆕 جديد اليوم: {newToday}\n📋 العروض: {offers}\n✅ العروض النشطة: {activeOffers}\n🤝 الصفقات المكتملة: {completed}\n⏳ الصفقات المعلقة: {pending}\n❌ الصفقات الملغاة: {canceled}\n💰 الحجم المتداول: {volume} USDT\n💲 العمولات: {fees} USDT\n👥 الإحالات: {referrals}',
+  },
+
+  error: '⚠️ حدث خطأ. يرجى المحاولة لاحقًا.',
+  invalidInput: '⚠️ إدخال غير صالح. يرجى المحاولة مرة أخرى.',
+  blocked: '🚫 تم حظر حسابك. يرجى التواصل مع الدعم.',
+  rateLimited: '⏳ يرجى الانتظار قبل إرسال طلب آخر.',
+};

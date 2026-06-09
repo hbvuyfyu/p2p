@@ -1,0 +1,20 @@
+{
+  "name": "usdt-p2p-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram P2P USDT Marketplace Bot",
+  "main": "src/bot.js",
+  "scripts": {
+    "start": "node src/bot.js",
+    "build": "echo 'Build OK - no compilation step needed'",
+    "dev": "node --watch src/bot.js"
+  },
+  "dependencies": {
+    "grammy": "^1.21.2",
+    "@supabase/supabase-js": "^2.45.0",
+    "express": "^4.19.2",
+    "winston": "^3.13.0",
+    "dotenv": "^16.4.5",
+    "uuid": "^10.0.0"
+  }
+}

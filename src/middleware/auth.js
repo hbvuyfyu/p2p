@@ -1,11 +1,13 @@
 const db = require('../db/queries');
-const { USER_STATUS, SESSION_STATES } = require('../config/constants');
+const { USER_STATUS } = require('../config/constants');
 const { getBotSetting } = require('../db/queries');
 const msg = require('../config/messages');
-const { getSession, clearSession } = require('./session');
 
 async function authMiddleware(ctx, next) {
   if (!ctx.from) return next();
+
+  // ✅ FIX: ensure state exists
+  ctx.state ??= {};
 
   const userId = ctx.from.id;
   let user = await db.getUser(userId);
@@ -22,9 +24,10 @@ async function authMiddleware(ctx, next) {
     return;
   }
 
-  // Check if bot is disabled (except for admins)
+  // Check if bot is disabled (except admins)
   if (!user.data.is_admin) {
     const botEnabled = await getBotSetting('bot_enabled');
+
     if (botEnabled.data && botEnabled.data.value !== 'true') {
       await ctx.reply(msg.admin.botDisabled);
       return;
@@ -36,10 +39,14 @@ async function authMiddleware(ctx, next) {
 }
 
 function requireAuth(ctx, next) {
+  // ✅ FIX: ensure state exists
+  ctx.state ??= {};
+
   if (!ctx.state.user) {
     ctx.reply(msg.error);
     return;
   }
+
   return next();
 }
 
